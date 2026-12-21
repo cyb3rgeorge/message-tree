@@ -39,7 +39,7 @@ let placing = false;
 
 function showGift(gift) {
     const image = document.createElement("img");
-    image.src = gift.picture;
+    image.src = "media/" + gift.picture;
     image.className = "gift";
     image.style.left = gift.x + "%";
     image.style.top = gift.y + "%";
@@ -54,7 +54,7 @@ function showGift(gift) {
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
-    count.textContent = "messages: " + giftCount;
+    count.textContent = "messages for George: " + giftCount;
 }
 
 
