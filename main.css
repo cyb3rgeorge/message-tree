@@ -112,3 +112,7 @@ button {
     border-radius: 16px;
     border-color: var(--color-black);
 }
+
+.footer {
+    margin-top: 64px;
+}
