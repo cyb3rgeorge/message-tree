@@ -12,7 +12,7 @@ body {
     background: var(--color-background);
     color: var(--color-white);
     text-align: center;
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: "Atkinson Hyperlegible Next", Helvetica, Arial, sans-serif;
     font-size: min(16px);
     padding: 16px;
     min-height: 100vh;
