@@ -122,3 +122,8 @@ a {
     text-decoration: underline;
     color: var(--color-white)
 }
+
+a :visited { 
+    text-decoration: underline;
+    color: var(--color-white)
+}
