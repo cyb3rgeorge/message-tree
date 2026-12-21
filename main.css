@@ -115,4 +115,10 @@ button {
 
 .footer {
     margin-top: 64px;
+    align-items: left;
+}
+
+a {
+    text-decoration: underline;
+    color: var(--color-white)
 }
