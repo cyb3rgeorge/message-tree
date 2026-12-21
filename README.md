@@ -1,5 +1,4 @@
 # Bestagonal Message Tree
-i just realised that my Advent has a strong hexagonal theme and this is part of that lol. 
 
 decorate my tree with ornaments based on space-themed hexagons, which are the James Webb Space Telescope's mirror segments, Starship's heat shield tiles, and Saturn's hexagon. 
 
